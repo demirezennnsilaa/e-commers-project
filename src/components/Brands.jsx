@@ -1,6 +1,6 @@
 export default function Brands() {
   return (
-    <section className="flex flex-col md:flex-row items-center justify-center gap-[60px] py-[160px] md:py-[50px]">
+    <section className="flex flex-col md:flex-row md:flex-wrap items-center justify-center w-full gap-[60px] md:gap-[30px] xl:gap-[60px] py-[160px] md:py-[50px]">
 
       <img src="/images/logos/hooli1.svg"
         alt="Hooli"
