@@ -11,7 +11,7 @@ export default function FeaturedPosts() {
     "/images/featured-mobile-1.png",
     "/images/featured-mobile-2.png",
   ];
-  
+
   return (
     <section className="w-full bg-white">
 
@@ -43,11 +43,11 @@ export default function FeaturedPosts() {
         {/* Desktop Cards */}
         <div className="hidden lg:flex flex-row justify-center items-center w-full gap-[30px]">
           {desktopImages.map((image) => (
-            <FeaturedDesktopCard
-              key={image}
-              image={image}
-            />
-          ))}
+  <FeaturedDesktopCard
+    key={image}
+    image={image}
+  />
+))}
         </div>
 
       </div>
