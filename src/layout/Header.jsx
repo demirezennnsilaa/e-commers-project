@@ -6,9 +6,13 @@ import {
   Heart,
   ChevronDown
 } from "lucide-react";
+
 import { Link } from "react-router-dom";
+import { useState } from "react";
 
 export default function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(true);
+
   return (
     <header className="w-full bg-white">
 
@@ -25,19 +29,40 @@ export default function Header() {
           </Link>
 
           <div className="flex items-center gap-6 text-[#252B42] lg:hidden">
+
             <Search className="w-6 h-6" />
+
             <ShoppingCart className="w-6 h-6" />
-            <AlignRight className="w-6 h-6" />
+
+            <button
+              type="button"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label="Toggle menu"
+              aria-expanded={isMenuOpen}
+              className="cursor-pointer"
+            >
+              <AlignRight className="w-6 h-6" />
+            </button>
+
           </div>
 
         </div>
 
         {/* Mobil navigasyon */}
-        <nav className="flex flex-col items-center gap-[30px] mt-[60px] mb-[98px] text-[30px] leading-[45px] font-medium text-[#737373] lg:hidden">
+        <nav
+          className={`${isMenuOpen ? "flex" : "hidden"}
+            flex-col items-center gap-[30px]
+            mt-[60px] mb-[98px]
+            text-[30px] leading-[45px]
+            font-medium text-[#737373] lg:hidden`}
+        >
 
           <Link to="/">Home</Link>
+
           <Link to="/shop">Product</Link>
+
           <Link to="/pricing">Pricing</Link>
+
           <Link to="/contact">Contact</Link>
 
         </nav>
@@ -53,8 +78,11 @@ export default function Header() {
           </Link>
 
           <Link to="/about">About</Link>
+
           <Link to="/blog">Blog</Link>
+
           <Link to="/contact">Contact</Link>
+
           <Link to="/pages">Pages</Link>
 
         </nav>
@@ -68,7 +96,9 @@ export default function Header() {
           </Link>
 
           <Search size={20} />
+
           <ShoppingCart size={20} />
+
           <Heart size={20} />
 
         </div>
