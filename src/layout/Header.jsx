@@ -11,7 +11,7 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 
 export default function Header() {
-  const [isMenuOpen, setIsMenuOpen] = useState(true);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
     <header className="w-full bg-white">
