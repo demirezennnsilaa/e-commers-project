@@ -25,13 +25,17 @@ export default function ShopProducts() {
                         md:justify-center
                         gap-x-[30px] gap-y-[48px]">
 
-          {products.map((product) => (
-            <ProductCard
-              key={product.id}
-              product={product}
-              variant="shop"
-            />
-          ))}
+          {products.map((product, index) => (
+  <div
+    key={product.id}
+    className={index >= 5 ? "hidden lg:flex" : "flex"}
+  >
+    <ProductCard
+      product={product}
+      variant="shop"
+    />
+  </div>
+))}
 
         </div>
 
