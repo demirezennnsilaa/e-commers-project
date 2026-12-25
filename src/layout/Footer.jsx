@@ -1,4 +1,4 @@
-
+import { useLocation } from "react-router-dom";
 import { FaFacebook, FaInstagram, FaTwitter } from "react-icons/fa";
 
 const footerLinks = [
@@ -30,11 +30,17 @@ const footerLinks = [
 ];
 
 export default function Footer() {
+  const location = useLocation();
+  const isShopPage = location.pathname === "/shop";
+
   return (
     <footer className="w-full tracking-[0.2px]">
 
       {/* FOOTER TOP */}
-      <div className="w-full bg-[#FAFAFA] lg:min-h-[142px]">
+      <div
+  className={`w-full lg:min-h-[142px]
+    ${isShopPage ? "bg-white" : "bg-[#FAFAFA]"}`}
+>
         <div
           className="w-[calc(100%-48px)] max-w-[321px] mx-auto
                      py-10 flex flex-col gap-5

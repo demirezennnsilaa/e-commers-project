@@ -1,9 +1,9 @@
 const categories = [
-  { id: 1, image: "/images/category-1.png" },
-  { id: 2, image: "/images/category-2.png" },
-  { id: 3, image: "/images/category-3.png" },
-  { id: 4, image: "/images/category-4.png" },
-  { id: 5, image: "/images/category-5.png" },
+  { id: 1, image: "/images/category-1.jpg" },
+  { id: 2, image: "/images/category-2.jpg" },
+  { id: 3, image: "/images/category-3.jpg" },
+  { id: 4, image: "/images/category-4.jpg" },
+  { id: 5, image: "/images/category-5.jpg" },
 ];
 
 export default function ShopCategories() {
